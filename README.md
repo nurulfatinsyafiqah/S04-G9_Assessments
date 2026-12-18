@@ -1,5 +1,6 @@
 
-Public Repository of Assignments and Assessments for S04-G9
+Public Repository of Assignments and Assessments for S04-G9 (Aside from the private group repository in SCST1133-2026-fall)
+
 
 
 Members:
